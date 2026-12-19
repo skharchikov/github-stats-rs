@@ -135,7 +135,7 @@ div.ellipsis {
 
 <div>
 <span class="progress">
-<span style="background-color: #dea584; width: 63.88%;" class="progress-item"></span><span style="background-color: #3178c6; width: 10.11%;" class="progress-item"></span><span style="background-color: #c22d40; width: 9.94%;" class="progress-item"></span><span style="background-color: #3572A5; width: 4.80%;" class="progress-item"></span><span style="background-color: #b07219; width: 3.05%;" class="progress-item"></span><span style="background-color: #e34c26; width: 3.02%;" class="progress-item"></span><span style="background-color: #555555; width: 1.23%;" class="progress-item"></span><span style="background-color: #89e051; width: 1.19%;" class="progress-item"></span><span style="background-color: #663399; width: 0.69%;" class="progress-item"></span><span style="background-color: #f1e05a; width: 0.66%;" class="progress-item"></span>
+<span style="background-color: #dea584; width: 64.09%;" class="progress-item"></span><span style="background-color: #3178c6; width: 10.05%;" class="progress-item"></span><span style="background-color: #c22d40; width: 9.88%;" class="progress-item"></span><span style="background-color: #3572A5; width: 4.77%;" class="progress-item"></span><span style="background-color: #b07219; width: 3.03%;" class="progress-item"></span><span style="background-color: #e34c26; width: 3.01%;" class="progress-item"></span><span style="background-color: #555555; width: 1.22%;" class="progress-item"></span><span style="background-color: #89e051; width: 1.19%;" class="progress-item"></span><span style="background-color: #663399; width: 0.69%;" class="progress-item"></span><span style="background-color: #f1e05a; width: 0.66%;" class="progress-item"></span>
 </span>
 </div>
 
@@ -146,7 +146,7 @@ div.ellipsis {
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Rust</span>
-<span class="percent">63.88%</span>
+<span class="percent">64.09%</span>
 </li>
 
             <li style="animation-delay: 150ms;">
@@ -154,7 +154,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">TypeScript</span>
-<span class="percent">10.11%</span>
+<span class="percent">10.05%</span>
 </li>
 
             <li style="animation-delay: 300ms;">
@@ -162,7 +162,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Scala</span>
-<span class="percent">9.94%</span>
+<span class="percent">9.88%</span>
 </li>
 
             <li style="animation-delay: 450ms;">
@@ -170,7 +170,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Python</span>
-<span class="percent">4.80%</span>
+<span class="percent">4.77%</span>
 </li>
 
             <li style="animation-delay: 600ms;">
@@ -178,7 +178,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Java</span>
-<span class="percent">3.05%</span>
+<span class="percent">3.03%</span>
 </li>
 
             <li style="animation-delay: 750ms;">
@@ -186,7 +186,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">HTML</span>
-<span class="percent">3.02%</span>
+<span class="percent">3.01%</span>
 </li>
 
             <li style="animation-delay: 900ms;">
@@ -194,7 +194,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">C</span>
-<span class="percent">1.23%</span>
+<span class="percent">1.22%</span>
 </li>
 
             <li style="animation-delay: 1050ms;">
